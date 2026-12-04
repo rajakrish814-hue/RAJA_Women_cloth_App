@@ -7,7 +7,7 @@ import pickle
 # Load Dataset
 # --------------------------
 
-df = pd.read_csv(r"C:\Users\rajak\OneDrive\Desktop\AIML COACHING\women_Clothing project .csv")
+df = pd.read_csv(r"women_Clothing project .csv")
 
 # --------------------------
 # Load Trained Model
